@@ -1,0 +1,8 @@
+{
+  "name": "ACE EdgeWatch 2026",
+  "description": "New 2026 AI features. A web application to monitor the status of various applications and cloud providers, inspired by a mobile UI design. Users can navigate to see the status of different services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
